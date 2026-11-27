@@ -1,0 +1,6 @@
+# 生产配置占位。示例项目不应打到真实生产。
+# 这里仍指向公开示例服务，避免误把 APP_ENV=prod 打到未知地址。
+# 接入真实应用后，请改成生产只读巡检地址，并确认账号权限。
+name: prod
+base_url: https://jsonplaceholder.typicode.com
+timeout: 8

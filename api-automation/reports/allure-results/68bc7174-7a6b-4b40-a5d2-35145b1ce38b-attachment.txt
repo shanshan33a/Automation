@@ -1,0 +1,2 @@
+INFO     http:http_client.py:67 请求 PATCH https://jsonplaceholder.typicode.com/posts/1 params=None
+INFO     http:http_client.py:82 响应 PATCH https://jsonplaceholder.typicode.com/posts/1 -> 200 (316ms) body={ "userId": 1, "id": 1, "title": "接口自动化-局部更新", "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto" }

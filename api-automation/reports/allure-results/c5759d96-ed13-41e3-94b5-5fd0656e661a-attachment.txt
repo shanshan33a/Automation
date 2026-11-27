@@ -1,0 +1,2 @@
+2026-11-20 17:17:56 | INFO | http | 请求 POST https://jsonplaceholder.typicode.com/posts params=None
+2026-11-20 17:17:56 | INFO | http | 响应 POST https://jsonplaceholder.typicode.com/posts -> 201 (333ms) body={ "title": "接口自动化-新建帖子", "body": "由 data/posts.yaml 驱动的创建请求", "userId": 1, "id": 101 }

@@ -1,0 +1,5 @@
+# 默认测试环境。直接执行 pytest 且不设置 APP_ENV 时使用本文件。
+# JSONPlaceholder 是公开的假 REST 服务：查询返回固定数据，写入只回显、不会落库。
+name: test
+base_url: https://jsonplaceholder.typicode.com
+timeout: 10

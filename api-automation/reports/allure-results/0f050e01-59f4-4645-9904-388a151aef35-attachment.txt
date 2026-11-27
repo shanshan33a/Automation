@@ -1,0 +1,2 @@
+2026-11-20 17:17:57 | INFO | http | 请求 GET https://jsonplaceholder.typicode.com/posts/0 params=None
+2026-11-20 17:17:57 | INFO | http | 响应 GET https://jsonplaceholder.typicode.com/posts/0 -> 404 (210ms) body={}

@@ -1,0 +1,2 @@
+2026-11-20 17:17:57 | INFO | http | 请求 DELETE https://jsonplaceholder.typicode.com/posts/1 params=None
+2026-11-20 17:17:57 | INFO | http | 响应 DELETE https://jsonplaceholder.typicode.com/posts/1 -> 200 (317ms) body={}

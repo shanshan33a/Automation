@@ -1,0 +1,6 @@
+# 本地 / 联调环境。
+# 当前示例与 test 指向同一个公开服务，只把超时放宽，方便断点调试。
+# 接入真实应用时，把 base_url 改成开发网关地址。
+name: dev
+base_url: https://jsonplaceholder.typicode.com
+timeout: 15

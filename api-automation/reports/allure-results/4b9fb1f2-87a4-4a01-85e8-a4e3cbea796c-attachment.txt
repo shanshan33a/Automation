@@ -1,0 +1,2 @@
+2026-11-20 17:17:56 | INFO | http | 请求 PUT https://jsonplaceholder.typicode.com/posts/1 params=None
+2026-11-20 17:17:56 | INFO | http | 响应 PUT https://jsonplaceholder.typicode.com/posts/1 -> 200 (498ms) body={ "id": 1, "title": "接口自动化-整体更新", "body": "PUT 按约定提交完整帖子", "userId": 1 }

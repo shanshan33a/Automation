@@ -1,0 +1,2 @@
+INFO     http:http_client.py:67 请求 POST https://jsonplaceholder.typicode.com/posts params=None
+INFO     http:http_client.py:82 响应 POST https://jsonplaceholder.typicode.com/posts -> 201 (333ms) body={ "title": "接口自动化-新建帖子", "body": "由 data/posts.yaml 驱动的创建请求", "userId": 1, "id": 101 }

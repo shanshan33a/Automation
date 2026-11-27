@@ -1,0 +1,2 @@
+INFO     http:http_client.py:67 请求 GET https://jsonplaceholder.typicode.com/posts params={'userId': 1}
+INFO     http:http_client.py:82 响应 GET https://jsonplaceholder.typicode.com/posts -> 200 (213ms) body=[ { "userId": 1, "id": 1, "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit", "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto" }, { "userId": ...(已截断)

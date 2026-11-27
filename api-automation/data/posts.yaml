@@ -1,0 +1,36 @@
+# 帖子接口的入参。
+# 地址、超时、Token 属于环境配置，不要写进本文件。
+# JSONPlaceholder 的写入不会落库，existing_post_id 使用服务端已有数据。
+
+# 服务端预先存在的帖子，用于查询和更新。
+existing_post_id: 1
+
+# GET /posts?userId= 的过滤条件。该用户在示例数据里有多篇帖子。
+filter_user_id: 1
+
+# 示例服务对不存在的 id 返回 404。0 不是有效帖子 id。
+not_found_post_id: 0
+
+# 列表和详情响应里至少应出现的字段。
+post_fields:
+  - userId
+  - id
+  - title
+  - body
+
+# POST /posts 的请求体。userId 在示例服务里是数字。
+create:
+  title: "接口自动化-新建帖子"
+  body: "由 data/posts.yaml 驱动的创建请求"
+  userId: 1
+
+# PUT 提交完整资源。
+replace:
+  id: 1
+  title: "接口自动化-整体更新"
+  body: "PUT 按约定提交完整帖子"
+  userId: 1
+
+# PATCH 只改标题，用来和 PUT 区分。
+patch:
+  title: "接口自动化-局部更新"

@@ -1,0 +1,6 @@
+{
+  "title": "接口自动化-新建帖子",
+  "body": "由 data/posts.yaml 驱动的创建请求",
+  "userId": 1,
+  "id": 101
+}
